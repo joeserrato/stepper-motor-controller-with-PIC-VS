@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Groot\\OneDrive\\Documents\\4th-1sem\\EMBEDDED\\Project\\FinalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A932526-770C-4A7B-BBCF-F6F7CD99DD8E}|FinalProject\\FinalProject.vbproj|C:\\Users\\Groot\\OneDrive\\Documents\\4th-1sem\\EMBEDDED\\Project\\FinalProject\\finalproject\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{1A932526-770C-4A7B-BBCF-F6F7CD99DD8E}|FinalProject\\FinalProject.vbproj|solutionrelative:finalproject\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A932526-770C-4A7B-BBCF-F6F7CD99DD8E}|FinalProject\\FinalProject.vbproj|c:\\users\\groot\\onedrive\\documents\\4th-1sem\\embedded\\project\\finalproject\\finalproject\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{1A932526-770C-4A7B-BBCF-F6F7CD99DD8E}|FinalProject\\FinalProject.vbproj|solutionrelative:finalproject\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A932526-770C-4A7B-BBCF-F6F7CD99DD8E}|FinalProject\\FinalProject.vbproj|C:\\Users\\Groot\\OneDrive\\Documents\\4th-1sem\\EMBEDDED\\Project\\FinalProject\\finalproject\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{1A932526-770C-4A7B-BBCF-F6F7CD99DD8E}|FinalProject\\FinalProject.vbproj|solutionrelative:finalproject\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Groot\\OneDrive\\Documents\\4th-1sem\\EMBEDDED\\Project\\FinalProject\\FinalProject\\Form1.vb",
+              "RelativeDocumentMoniker": "FinalProject\\Form1.vb",
+              "ToolTip": "C:\\Users\\Groot\\OneDrive\\Documents\\4th-1sem\\EMBEDDED\\Project\\FinalProject\\FinalProject\\Form1.vb [Design]*",
+              "RelativeToolTip": "FinalProject\\Form1.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-29T03:34:12.93Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\Groot\\OneDrive\\Documents\\4th-1sem\\EMBEDDED\\Project\\FinalProject\\FinalProject\\Form1.vb",
+              "RelativeDocumentMoniker": "FinalProject\\Form1.vb",
+              "ToolTip": "C:\\Users\\Groot\\OneDrive\\Documents\\4th-1sem\\EMBEDDED\\Project\\FinalProject\\FinalProject\\Form1.vb*",
+              "RelativeToolTip": "FinalProject\\Form1.vb*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-29T03:43:34.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\Groot\\OneDrive\\Documents\\4th-1sem\\EMBEDDED\\Project\\FinalProject\\FinalProject\\Form1.Designer.vb",
+              "RelativeDocumentMoniker": "FinalProject\\Form1.Designer.vb",
+              "ToolTip": "C:\\Users\\Groot\\OneDrive\\Documents\\4th-1sem\\EMBEDDED\\Project\\FinalProject\\FinalProject\\Form1.Designer.vb",
+              "RelativeToolTip": "FinalProject\\Form1.Designer.vb",
+              "ViewState": "AgIAAO8BAAAAAAAAAADwvw0CAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-11-29T04:38:05.448Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

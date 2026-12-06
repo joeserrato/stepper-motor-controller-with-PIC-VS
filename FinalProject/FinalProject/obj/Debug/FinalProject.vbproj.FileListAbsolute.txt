@@ -1,0 +1,13 @@
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\bin\Debug\FinalProject.exe.config
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\bin\Debug\FinalProject.exe
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\bin\Debug\FinalProject.pdb
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\bin\Debug\FinalProject.xml
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\obj\Debug\FinalProject.vbproj.AssemblyReference.cache
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\obj\Debug\FinalProject.Form1.resources
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\obj\Debug\FinalProject.Resources.resources
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\obj\Debug\FinalProject.vbproj.GenerateResource.cache
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\obj\Debug\FinalProject.vbproj.CoreCompileInputs.cache
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\obj\Debug\FinalProject.exe
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\obj\Debug\FinalProject.xml
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\obj\Debug\FinalProject.pdb
+C:\Users\Groot\OneDrive\Documents\4th-1sem\EMBEDDED\Project\FinalProject\FinalProject\obj\Debug\FinalProject.exe.config
